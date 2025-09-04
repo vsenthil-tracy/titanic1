@@ -1,0 +1,30 @@
+name: 'titanic1'
+version: '1.0.0'
+config-version: 2
+
+# 👇 this must match the profile name in profiles.yml
+profile: 'titanic1'
+
+# Paths
+model-paths: ["models"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+# dbt will ignore these folders
+analysis-paths: ["analysis"]
+snapshot-paths: ["snapshots"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  titanic1:
+    bronze:
+      +schema: demo_db
+      +materialized: table
+    silver:
+      +schema: demo_db
+      +materialized: table
+    gold:
+      +schema: demo_db
+      +materialized: table

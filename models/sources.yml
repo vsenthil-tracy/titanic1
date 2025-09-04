@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: demo_source
+    database: workspace       # your catalog
+    schema: demo_db
+    tables:
+      - name: titanic

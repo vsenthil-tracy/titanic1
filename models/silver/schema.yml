@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: clean_titanic
+    description: "Cleaned Titanic dataset with imputed age and filtered rows"
+    columns:
+      - name: passengerid
+        tests:
+          - not_null
+          - unique
+      - name: sex
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['male', 'female']
+      - name: survived
+        tests:
+          - not_null
+          - accepted_values:
+              values: [0, 1]

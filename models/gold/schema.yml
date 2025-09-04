@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: titanic_survival_summary
+    description: "Aggregated Titanic features by sex"
+    columns:
+      - name: sex
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['male', 'female']
+      - name: survival_rate
+        description: "Average survival probability for each sex"
+      - name: avg_age
+        description: "Average age for each sex"
+      - name: passenger_count
+        description: "Number of passengers in each sex group"

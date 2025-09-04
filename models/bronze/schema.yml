@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_titanic
+    description: "Raw Titanic dataset ingested from workspace.demo_db.titanic"
+    columns:
+      - name: passengerid
+        tests:
+          - not_null
+          - unique
